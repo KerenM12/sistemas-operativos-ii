@@ -1,0 +1,52 @@
+﻿@use '@angular/material' as mat;
+
+html {
+  color-scheme: light;
+  @include mat.theme((
+    color: mat.$cyan-palette,
+    typography: Roboto,
+    density: -1
+  ));
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: #f4f1ea;
+  color: #1d2528;
+  font-family: Roboto, Arial, sans-serif;
+  margin: 0;
+}
+
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; }
+button { letter-spacing: 0; }
+
+.page {
+  margin: 0 auto;
+  max-width: 1240px;
+  padding: 30px 18px;
+}
+
+.panel {
+  background: #fffdf8;
+  border: 1px solid #d8d0c3;
+  border-radius: 6px;
+  box-shadow: 0 12px 34px rgba(49, 43, 34, .08);
+  padding: 22px;
+}
+
+.toolbar-spacer { flex: 1 1 auto; }
+table { width: 100%; }
+
+.mat-mdc-raised-button.mat-primary,
+.mat-mdc-unelevated-button.mat-primary,
+.mat-mdc-fab.mat-primary,
+.mat-mdc-mini-fab.mat-primary {
+  --mdc-filled-button-container-color: #113f45;
+  --mdc-filled-button-label-text-color: #ffffff;
+}
+
+@media (max-width: 720px) {
+  .page { padding: 18px 12px; }
+}
